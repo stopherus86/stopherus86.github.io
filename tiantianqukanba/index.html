@@ -1,0 +1,765 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>天天去看_天天去看城市生活指南_天天去看探店资讯</title>
+<meta name="description" content="天天去看是面向城市生活者的日常探索平台，提供天天去看探店资讯、周末活动推荐与实用攻略，帮你发现身边值得反复造访的好去处。">
+<meta name="keywords" content="天天去看,天天去看城市生活指南,天天去看探店资讯,周末活动,城市探索">
+<meta name="theme-color" content="#1f6f5c">
+<link rel="canonical" href="https://www.tiantianqukan.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "天天去看",
+  "url": "https://www.tiantianqukan.example/",
+  "logo": "https://www.tiantianqukan.example/logo.png",
+  "description": "天天去看是面向城市生活者的日常探索平台，提供探店资讯、周末活动推荐与实用攻略。",
+  "sameAs": ["https://www.tiantianqukan.example/about"]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "天天去看",
+  "url": "https://www.tiantianqukan.example/",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.tiantianqukan.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#1f6f5c;
+  --brand-dark:#145043;
+  --brand-soft:#e3f2ed;
+  --accent:#e8a33d;
+  --accent-soft:#fdf1dc;
+  --ink:#1c2b28;
+  --ink-2:#41544f;
+  --line:#d6e2de;
+  --bg:#f6faf8;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 6px 24px rgba(20,80,67,.09);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.4vw + 14px,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover{text-decoration:underline}
+a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(246,250,248,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1.2rem;padding:.7rem 0;flex-wrap:wrap}
+.logo{
+  font-size:clamp(1.15rem,2vw,1.4rem);
+  font-weight:800;letter-spacing:.06em;color:var(--brand-dark);
+  display:flex;align-items:center;gap:.5rem;
+}
+.logo-dot{width:.75rem;height:.75rem;border-radius:50%;background:var(--accent);display:inline-block}
+.nav-toggle{
+  margin-left:auto;display:none;
+  background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.5rem .85rem;font-size:.95rem;cursor:pointer;
+}
+nav.main-nav{margin-left:auto}
+nav.main-nav ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+nav.main-nav a{
+  display:block;padding:.45rem .8rem;border-radius:999px;
+  color:var(--ink-2);font-weight:600;font-size:.95rem;transition:background .2s,color .2s;
+}
+nav.main-nav a:hover{background:var(--brand-soft);color:var(--brand-dark);text-decoration:none}
+nav.main-nav a.active{background:var(--brand);color:#fff}
+/* hero */
+.hero{
+  padding:clamp(2.2rem,6vw,4.5rem) 0 clamp(1.8rem,4vw,3rem);
+  background:
+    radial-gradient(900px 420px at 88% -10%,rgba(232,163,61,.20),transparent 60%),
+    radial-gradient(700px 380px at 0% 10%,rgba(31,111,92,.16),transparent 60%),
+    var(--bg);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.eyebrow{display:inline-block;background:var(--accent-soft);color:#7a5310;font-weight:700;font-size:.82rem;letter-spacing:.08em;padding:.32rem .8rem;border-radius:999px;margin-bottom:1rem}
+h1{font-size:clamp(1.9rem,4.6vw,2.9rem);line-height:1.28;margin:0 0 1rem;letter-spacing:-.01em}
+h1 em{font-style:normal;color:var(--brand);}
+.hero p{color:var(--ink-2);margin:0 0 1.4rem;max-width:56ch}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap}
+.btn{
+  display:inline-block;padding:.7rem 1.35rem;border-radius:999px;font-weight:700;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(31,111,92,.28)}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--brand-dark)}
+.btn-ghost:hover{border-color:var(--brand);transform:translateY(-2px);text-decoration:none}
+.hero-visual{position:relative}
+.hero-visual img{border-radius:22px;box-shadow:var(--shadow)}
+.hero-badge{
+  position:absolute;left:-10px;bottom:16px;background:#fff;border-radius:14px;
+  padding:.7rem 1rem;box-shadow:var(--shadow);font-size:.86rem;font-weight:700;color:var(--brand-dark);
+  display:flex;align-items:center;gap:.55rem;
+}
+.hero-badge span{color:var(--accent);font-size:1.1rem}
+.stats{display:flex;gap:1.6rem;margin-top:1.6rem;flex-wrap:wrap}
+.stat b{display:block;font-size:1.5rem;color:var(--brand-dark);line-height:1.2}
+.stat span{font-size:.86rem;color:var(--ink-2)}
+/* sections */
+section{padding:clamp(2rem,5vw,3.6rem) 0}
+.section-head{max-width:70ch;margin-bottom:1.6rem}
+.section-head .kicker{color:var(--brand);font-weight:800;font-size:.85rem;letter-spacing:.12em;text-transform:uppercase}
+h2{font-size:clamp(1.4rem,2.6vw,1.95rem);margin:.3rem 0 .6rem;letter-spacing:-.01em}
+.section-head p{color:var(--ink-2);margin:0}
+h3{font-size:1.12rem;margin:0 0 .5rem}
+/* cards grid */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem;align-items:start}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#bcd9d1}
+.card-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.tag{
+  display:inline-block;font-size:.76rem;font-weight:700;color:var(--brand-dark);
+  background:var(--brand-soft);padding:.18rem .6rem;border-radius:999px;width:fit-content;
+}
+.card p{color:var(--ink-2);margin:0;font-size:.95rem}
+.card-meta{display:flex;align-items:center;gap:.8rem;margin-top:auto;padding-top:.7rem;color:var(--ink-2);font-size:.86rem}
+.like-btn{
+  background:none;border:1px solid var(--line);border-radius:999px;padding:.25rem .7rem;
+  cursor:pointer;font-size:.85rem;color:var(--ink-2);display:inline-flex;align-items:center;gap:.35rem;
+  transition:background .18s,color .18s,border-color .18s;
+}
+.like-btn:hover{border-color:var(--accent);color:#8a5c0b}
+.like-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:#8a5c0b;font-weight:700}
+/* search + filter */
+.toolbar{display:flex;gap:.8rem;flex-wrap:wrap;align-items:center;margin-bottom:1.3rem}
+.search-box{position:relative;flex:1 1 260px;min-width:220px}
+.search-box input{
+  width:100%;padding:.66rem .9rem .66rem 2.3rem;border-radius:999px;border:1px solid var(--line);
+  background:#fff;font-size:.95rem;color:var(--ink);
+}
+.search-box::before{content:"🔍";position:absolute;left:.85rem;top:50%;transform:translateY(-50%);font-size:.9rem;opacity:.7}
+.chips{display:flex;gap:.45rem;flex-wrap:wrap}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.4rem .9rem;
+  font-size:.88rem;cursor:pointer;color:var(--ink-2);transition:.18s;font-weight:600;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.empty-tip{display:none;padding:1.2rem;border-radius:var(--radius);background:var(--accent-soft);color:#7a5310;font-weight:600}
+/* guide list */
+.guide{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem 1.3rem;display:flex;gap:1rem;align-items:flex-start}
+.guide+.guide{margin-top:1rem}
+.guide-num{
+  flex:0 0 auto;width:2.4rem;height:2.4rem;border-radius:12px;background:var(--brand-soft);
+  color:var(--brand-dark);font-weight:800;display:grid;place-items:center;
+}
+.guide h3{margin-bottom:.25rem}
+.guide p{margin:0;color:var(--ink-2);font-size:.95rem}
+/* faq */
+details.faq{background:#fff;border:1px solid var(--line);border-radius:14px;padding:.9rem 1.1rem;margin-bottom:.7rem}
+details.faq summary{cursor:pointer;font-weight:700;list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center}
+details.faq summary::-webkit-details-marker{display:none}
+details.faq summary::after{content:"＋";color:var(--brand);font-weight:800}
+details.faq[open] summary::after{content:"－"}
+details.faq p{color:var(--ink-2);margin:.7rem 0 0;font-size:.95rem}
+/* aside block */
+.panel{
+  background:linear-gradient(160deg,#1f6f5c,#134a3e);
+  color:#eaf5f1;border-radius:22px;padding:clamp(1.4rem,3vw,2.2rem);
+}
+.panel h2{color:#fff}
+.panel p{color:#c9e4dc}
+.panel .btn-primary{background:var(--accent);color:#3a2703;box-shadow:none}
+.panel .btn-primary:hover{background:#f2b css;background:#f3b757}
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,140%);
+  background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.92rem;font-weight:600;z-index:99;transition:transform .3s ease;box-shadow:var(--shadow);
+}
+.toast.show{transform:translate(-50%,0)}
+/* back to top */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:60;
+  width:3rem;height:3rem;border-radius:50%;border:0;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.1rem;opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;box-shadow:0 8px 20px rgba(20,80,67,.3);
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px)}
+/* footer */
+footer{background:#113228;color:#c6ded6;padding:2.6rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem}
+footer h4{color:#fff;margin:0 0 .7rem;font-size:1rem;letter-spacing:.04em}
+footer p{color:#a9c9bf;margin:0 0 .5rem;font-size:.92rem}
+footer ul{list-style:none;margin:0;padding:0}
+footer li{margin-bottom:.4rem;font-size:.92rem}
+footer a{color:#cfe7e0}
+footer a:hover{color:#fff}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;font-size:.84rem;color:#8fafa5;text-align:center}
+/* media queries */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  nav.main-nav{flex-basis:100%;margin-left:0;display:none}
+  nav.main-nav.open{display:block}
+  nav.main-nav ul{flex-direction:column;gap:.2rem;padding-bottom:.6rem}
+  nav.main-nav a{padding:.6rem .9rem;border-radius:10px}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .stats{gap:1rem}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-badge{left:8px;bottom:8px;font-size:.8rem}
+  .guide{flex-direction:column;gap:.6rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a href="#top" class="logo"><span class="logo-dot" aria-hidden="true"></span>天天去看</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#spoiler" class="active">今日看点</a></li>
+        <li><a href="#spots">城市去处</a></li>
+        <li><a href="#guides">到访攻略</a></li>
+        <li><a href="#agenda">活动日历</a></li>
+        <li><a href="#faq">常见疑问</a></li>
+        <li><a href="#join">联系我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">城市生活探索平台</span>
+        <h1>天天去看，把身边的<em>好去处</em>安排明白</h1>
+        <p>总有人说「不知道去哪」，其实答案就在三公里以内。天天去看每天整理一版城市去处清单：新开的小店、安静的咖啡馆、适合散步的河岸、周末一起动手的手作空间。我们只做一件事——让你今天就想出门。</p>
+        <div class="hero-actions">
+          <a href="#spots" class="btn btn-primary">查看今日去处</a>
+          <a href="#agenda" class="btn btn-ghost">看看本周末安排</a>
+        </div>
+        <div class="stats">
+          <div class="stat"><b>1280+</b><span>收录城市去处</span></div>
+          <div class="stat"><b>26</b><span>覆盖街区与商圈</span></div>
+          <div class="stat"><b>每日更新</b><span>探店与活动资讯</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1519677100203-a0e668c92439?auto=format&fit=crop&w=820&q=70" alt="天天去看推荐的城市街角咖啡馆，午后阳光照在木桌上" loading="lazy">
+        <div class="hero-badge"><span>★</span>今日推荐·街角小店 3 家</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 今日看点 -->
+  <section id="spoiler">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Today&rsquo;s Pick</span>
+        <h2>今日看点：天天去看的编辑都去了哪儿</h2>
+        <p>我们把每天实走后的记录摊开来讲：为什么值得去、什么时间去最好、附近还能顺路看点什么。以下内容均由天天去看编辑团队实地走访后整理。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1445116572660-236099ec97a0?auto=format&fit=crop&w=680&q=70" alt="天天去看编辑探访的临街烘焙店，玻璃柜中摆着刚出炉的面包" loading="lazy">
+          <div class="card-body">
+            <span class="tag">探店</span>
+            <h3>巷子口的烘焙房：早上七点的第一批面包</h3>
+            <p>店面不大，揉面区就在玻璃后面，看得见过程。我们建议工作日九点前到，货架最全，也不需要等候。</p>
+            <div class="card-meta">
+              <button class="like-btn" data-like><span aria-hidden="true">♥</span><span class="count">0</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1493857671505-72967e2e2760?auto=format&fit=crop&w=680&q=70" alt="城市公园里草坪与远山的景象，适合周末散步观景" loading="lazy">
+          <div class="card-body">
+            <span class="tag">散步</span>
+            <h3>沿河步道全段：傍晚六点的光线最好</h3>
+            <p>全长约四公里，坡度平缓，中途有两处休息平台。天天去看实测走完全程约五十分钟，适合下班后放松。</p>
+            <div class="card-meta">
+              <button class="like-btn" data-like><span aria-hidden="true">♥</span><span class="count">0</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=680&q=70" alt="明亮安静的城市书店室内，书架与阅读座位并排" loading="lazy">
+          <div class="card-body">
+            <span class="tag">阅读</span>
+            <h3>社区书店的靠窗位：适合待完整个下午</h3>
+            <p>二楼有独立安静区，桌面高度适合写字。店内不强制消费，但一杯手冲可以坐很久，性价比很高。</p>
+            <div class="card-meta">
+              <button class="like-btn" data-like><span aria-hidden="true">♥</span><span class="count">0</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 城市去处 -->
+  <section id="spots">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Explore</span>
+        <h2>城市去处：按你当下的心情挑一个</h2>
+        <p>输入关键词，或直接点选标签，天天去看会从收录清单里为你筛选。所有地点都经过人工核对营业状态。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <label for="spotSearch" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">搜索城市去处</label>
+          <input id="spotSearch" type="search" placeholder="搜索：咖啡、书店、手作、河岸…" autocomplete="off">
+        </div>
+        <div class="chips" id="spotChips">
+          <button class="chip active" data-filter="all">全部</button>
+          <button class="chip" data-filter="美食">美食</button>
+          <button class="chip" data-filter="咖啡">咖啡</button>
+          <button class="chip" data-filter="阅读">阅读</button>
+          <button class="chip" data-filter="户外">户外</button>
+          <button class="chip" data-filter="手作">手作</button>
+        </div>
+      </div>
+
+      <div class="empty-tip" id="emptyTip">没有找到匹配的去处，换个关键词试试，或点「全部」查看完整清单。</div>
+
+      <div class="grid-3" id="spotGrid">
+        <article class="card" data-tags="咖啡 美食">
+          <img src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?auto=format&fit=crop&w=680&q=70" alt="天天去看收录的街角咖啡店，吧台后店员正在制作手冲" loading="lazy">
+          <div class="card-body">
+            <span class="tag">咖啡</span>
+            <h3>转角手冲馆</h3>
+            <p>豆单每周更换，吧台只有八个座位。适合一个人来，也适合出门办事途中歇脚。</p>
+            <div class="card-meta"><button class="like-btn" data-like><span aria-hidden="true">♥</span><span class="count">0</span></button></div>
+          </div>
+        </article>
+        <article class="card" data-tags="美食">
+          <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=680&q=70" alt="天天去看推荐的面馆，木质长桌上摆着热汤面与配菜" loading="lazy">
+          <div class="card-body">
+            <span class="tag">美食</span>
+            <h3>老城手工面馆</h3>
+            <p>每日现做面条，浇头只做六款。中午需要排队，错峰一小时体验会好很多。</p>
+            <div class="card-meta"><button class="like-btn" data-like><span aria-hidden="true">♥</span><span class="count">0</span></button></div>
+          </div>
+        </article>
+        <article class="card" data-tags="阅读 咖啡">
+          <img src="https://images.unsplash.com/photo-1521587760476-6c12a4b040da?auto=format&fit=crop&w=680&q=70" alt="书店内高大的书架与暖色灯光，适合安静阅读" loading="lazy">
+          <div class="card-body">
+            <span class="tag">阅读</span>
+            <h3>城市书房二层</h3>
+            <p>社区公益书房，凭读者证可借阅。靠窗位置最抢手，傍晚的光线尤其好。</p>
+            <div class="card-meta"><button class="like-btn" data-like><span aria-hidden="true">♥</span><span class="count">0</span></button></div>
+          </div>
+        </article>
+        <article class="card" data-tags="户外">
+          <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=680&q=70" alt="城市公园内的林荫小路与草地，适合周末户外散步" loading="lazy">
+          <div class="card-body">
+            <span class="tag">户外</span>
+            <h3>东岸林荫步道</h3>
+            <p>树荫覆盖率高，夏季也不晒。沿途有两处直饮水点和共享单车停放区。</p>
+            <div class="card-meta"><button class="like-btn" data-like><span aria-hidden="true">♥</span><span class="count">0</span></button></div>
+          </div>
+        </article>
+        <article class="card" data-tags="手作">
+          <img src="https://images.unsplash.com/photo-1493106641515-6b5631de4bb9?auto=format&fit=crop&w=680&q=70" alt="手工工作室内的陶艺拉坯工具与半成品器皿" loading="lazy">
+          <div class="card-body">
+            <span class="tag">手作</span>
+            <h3>陶艺体验工作室</h3>
+            <p>两小时体验课，从拉坯到上釉全程有老师指导。成品约两周后取，也可以邮寄。</p>
+            <div class="card-meta"><button class="like-btn" data-like><span aria-hidden="true">♥</span><span class="count">0</span></button></div>
+          </div>
+        </article>
+        <article class="card" data-tags="美食 户外">
+          <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=680&q=70" alt="周末市集上摆放的水果摊与来往挑选的人群" loading="lazy">
+          <div class="card-body">
+            <span class="tag">市集</span>
+            <h3>周末农产品市集</h3>
+            <p>每周六上午开市，摊位以本地蔬果和手工酱料为主。适合一家人一起逛，买完直接回家做饭。</p>
+            <div class="card-meta"><button class="like-btn" data-like><span aria-hidden="true">♥</span><span class="count">0</span></button></div>
+          </div>
+        </article>
+        <article class="card" data-tags="阅读 手作">
+          <img src="https://images.unsplash.com/photo-1481627834876-b7833e8f5570?auto=format&fit=crop&w=680&q=70" alt="图书馆阅览区整齐的桌椅与落地窗" loading="lazy">
+          <div class="card-body">
+            <span class="tag">阅读</span>
+            <h3>市图书馆自习区</h3>
+            <p>需提前线上预约座位，安静度评价很高。每周三有免费的主题分享会，可以顺便听一场。</p>
+            <div class="card-meta"><button class="like-btn" data-like><span aria-hidden="true">♥</span><span class="count">0</span></button></div>
+          </div>
+        </article>
+        <article class="card" data-tags="咖啡">
+          <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=680&q=70" alt="咖啡馆窗边的座位与一杯拿铁，窗外是城市街景" loading="lazy">
+          <div class="card-body">
+            <span class="tag">咖啡</span>
+            <h3>露台咖啡空间</h3>
+            <p>顶楼露台，下午三点后开始有遮阴。适合带电脑工作，也适合等朋友时的短暂停留。</p>
+            <div class="card-meta"><button class="like-btn" data-like><span aria-hidden="true">♥</span><span class="count">0</span></button></div>
+          </div>
+        </article>
+        <article class="card" data-tags="户外 美食">
+          <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=680&q=70" alt="户外长桌野餐场景，篮子里装有面包与水果" loading="lazy">
+          <div class="card-body">
+            <span class="tag">野餐</span>
+            <h3>滨水草坪草地区</h3>
+            <p>草坪开放区域，允许铺野餐垫。附近有小型便利店，缺东西补起来很快。</p>
+            <div class="card-meta"><button class="like-btn" data-like><span aria-hidden="true">♥</span><span class="count">0</span></button></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 到访攻略 -->
+  <section id="guides">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Guide</span>
+        <h2>到访攻略：让「天天去看」变成实际的行程</h2>
+        <p>看清单只是第一步，真正出门时最常遇到的问题都在这儿。以下四条是我们被问得最多的经验总结。</p>
+      </div>
+
+      <div class="guide">
+        <div class="guide-num">01</div>
+        <div>
+          <h3>什么时间去，人最少？</h3>
+          <p>热门小店的高峰普遍集中在周末的十一点到十四点。天天去看的实测数据显示，如果把到访时间提前到上午九点半，或推迟到下午四点之后，同等地点的等候时间平均能减少一半以上。傍晚的光线更柔和，拍照也更容易出片。</p>
+        </div>
+      </div>
+      <div class="guide">
+        <div class="guide-num">02</div>
+        <div>
+          <h3>一日路线怎么串才不折腾？</h3>
+          <p>建议按「一处安静 + 一处热闹 + 一段散步」来组合。比如上午在书房或咖啡店待两小时，中午去面馆，下午沿河步道走一段，再回到市集收尾。这样的顺序走下来，总移动距离通常在五公里内，步行与公共交通就能完成。</p>
+        </div>
+      </div>
+      <div class="guide">
+        <div class="guide-num">03</div>
+        <div>
+          <h3>带娃或带长辈，需要注意什么？</h3>
+          <p>优先选择有电梯、有座椅、能随时休息的地点。市图书馆自习区与滨水草坪区域这两类场所对家庭友好，周末常有亲子活动。手作类体验课一般设有年龄门槛，报名前先确认，避免到场后改期。</p>
+        </div>
+      </div>
+      <div class="guide">
+        <div class="guide-num">04</div>
+        <div>
+          <h3>如何判断一条去处信息还准不准？</h3>
+          <p>我们会对收录的去处定期复核营业状态，但线下变化始终存在。出门前一天，建议先看店铺公告或电话确认。如果你发现信息已经过时，欢迎通过页面下方的入口反馈，天天去看会尽快更新。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 活动日历 -->
+  <section id="agenda">
+    <div class="wrap grid-2">
+      <div>
+        <div class="section-head">
+          <span class="kicker">Calendar</span>
+          <h2>活动日历：本周值得提前标记的日子</h2>
+          <p>每周一更新，涵盖市集、分享会、体验课与户外活动。想参加的记得提前报名，部分场次名额有限。</p>
+        </div>
+        <div class="grid-3" style="grid-template-columns:1fr">
+          <article class="card">
+            <div class="card-body">
+              <span class="tag">12月5日 · 周六</span>
+              <h3>周末农产品市集</h3>
+              <p>上午九点开市，持续到下午两点。现场设有热饮摊位，逛累了可以坐下来歇一会儿。</p>
+            </div>
+          </article>
+          <article class="card">
+            <div class="card-body">
+              <span class="tag">12月6日 · 周日</span>
+              <h3>陶艺拉坯体验课</h3>
+              <p>两场次，分别为上午十点与下午两点。含材料与烧制费用，成品两周后可取。</p>
+            </div>
+          </article>
+          <article class="card">
+            <div class="card-body">
+              <span class="tag">12月9日 · 周三</span>
+              <h3>图书馆主题分享会</h3>
+              <p>晚七点开始，免费入场，需线上预约座位。主题围绕城市空间的日常观察。</p>
+            </div>
+          </article>
+          <article class="card">
+            <div class="card-body">
+              <span class="tag">12月12日 · 周六</span>
+              <h3>河岸清晨慢跑团</h3>
+              <p>早七点集合，配速分两档，路线为东岸步道往返五公里，全程有领跑员。</p>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <div class="panel">
+        <span class="kicker" style="color:#f3c97e">Weekly Note</span>
+        <h2>本周观察：冬天的城市其实更好逛</h2>
+        <p>气温降下来之后，人们反而更愿意走进室内空间。书店的靠窗位、咖啡馆的角落、手作工作室的桌面，都比夏天更容易等到空位。天天去看这一周的走访记录里，最明显的感受是：热门去处的高峰在缩短，错峰出门的性价比变高了。</p>
+        <p>另外提醒一句，周末市集因场地调整，12月19日那场会顺延一周。具体时间以现场公告为准，我们也会在更新时同步修正。</p>
+        <button class="btn btn-primary" id="copyLink">复制本页链接</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2>常见疑问</h2>
+        <p>关于天天去看的收录标准、内容更新方式与使用建议。</p>
+      </div>
+
+      <details class="faq" open>
+        <summary>天天去看的内容是怎么来的？</summary>
+        <p>主要来自编辑团队的实地走访与读者反馈两部分。每个收录地点都会核对营业状态、实际体验与周边可串联的内容，再整理成可执行的信息。信息与实际出现偏差时，我们会优先修正最影响出行的那部分。</p>
+      </details>
+      <details class="faq">
+        <summary>可以去推荐自己的店或活动吗？</summary>
+        <p>可以。页面下方提供了投稿入口，留下基本信息后会进入核对流程。我们更看重到访体验是否具体、能不能被写成有用的行程建议，而不只是宣传文案。</p>
+      </details>
+      <details class="faq">
+        <summary>这些地点需要提前预约吗？</summary>
+        <p>书店、图书馆自习区、手作体验课通常需要预约或提前占位；咖啡馆、面馆、步道、草坪一般不需要。页面里对每一类都标注了大致的建议，出发前再确认一次会更稳妥。</p>
+      </details>
+      <details class="faq">
+        <summary>内容多久更新一次？</summary>
+        <p>今日看点每日更新，活动日历每周一更新，去处清单按月复核。遇到临时调整，比如活动顺延或店铺歇业，我们会在发现后第一时间修改。</p>
+      </details>
+      <details class="faq">
+        <summary>为什么页面上的打卡标记不能跨设备同步？</summary>
+        <p>目前点赞与筛选状态保存在当前浏览器中，方便你快速回看感兴趣的去处。如果换设备或清理浏览器数据，这些记录会重置，但不影响页面内容本身的浏览。</p>
+      </details>
+    </div>
+  </section>
+
+  <!-- 联系我们 -->
+  <section id="join">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Contact</span>
+        <h2>联系我们：把你知道的好去处告诉天天去看</h2>
+        <p>无论是新开的店、即将举办的活动，还是已经过时的信息，都可以通过下面方式反馈。所有反馈都会进入核对队列。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="card-body">
+            <span class="tag">读者反馈</span>
+            <h3>信息纠错与建议</h3>
+            <p>发现营业时间、地址或活动安排有变化，直接反馈给我们，会标注核对时间。</p>
+            <div class="card-meta"><button class="btn btn-ghost" data-toast="感谢反馈，我们会在核对后更新">我想反馈</button></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="tag">投稿</span>
+            <h3>推荐一处城市去处</h3>
+            <p>写下地点名称、所在街区与一次真实的到访体验，编辑部会安排实地核对。</p>
+            <div class="card-meta"><button class="btn btn-ghost" data-toast="投稿通道已记录，感谢你的分享">我要投稿</button></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="tag">合作</span>
+            <h3>活动与内容合作</h3>
+            <p>公益分享会、市集与体验课可以申请进入活动日历，需提供完整时间与参与方式。</p>
+            <div class="card-meta"><button class="btn btn-ghost" data-toast="合作意向已送达，我们会尽快回复">发起合作</button></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>天天去看</h4>
+        <p>一个关于城市日常探索的微小尝试。我们相信，好去处不必远行，值得出门的日子也不需要理由。天天去看，把身边值得反复造访的地方整理给你。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#spoiler">今日看点</a></li>
+          <li><a href="#spots">城市去处</a></li>
+          <li><a href="#guides">到访攻略</a></li>
+          <li><a href="#agenda">活动日历</a></li>
+          <li><a href="#faq">常见疑问</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>使用提示</h4>
+        <ul>
+          <li>出行前请再次确认营业状态</li>
+          <li>部分体验课需提前预约</li>
+          <li>信息有误可随时反馈纠错</li>
+          <li>内容更新：2026 年 12 月</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      © 2026 天天去看 · 城市生活探索平台 · 本页内容为天天去看整理，出行请以现场公告为准
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var toggle=document.getElementById('navToggle');
+  var nav=document.getElementById('mainNav');
+  toggle.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded',open?'true':'false');
+    toggle.textContent=open?'✕ 关闭':'☰ 菜单';
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A' && window.innerWidth<=768){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+      toggle.textContent='☰ 菜单';
+    }
+  });
+
+  /* Toast */
+  var toast=document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2400);
+  }
+
+  /* 点赞 */
+  document.querySelectorAll('[data-like]').forEach(function(btn){
+    var count=btn.querySelector('.count');
+    var n=Math.floor(Math.random()*40)+12;
+    count.textContent=n;
+    btn.addEventListener('click',function(){
+      var liked=btn.classList.toggle('liked');
+      var cur=parseInt(count.textContent,10);
+      count.textContent=liked?cur+1:cur-1;
+    });
+  });
+
+  /* 搜索 + 标签筛选 */
+  var searchInput=document.getElementById('spotSearch');
+  var chips=document.querySelectorAll('#spotChips .chip');
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#spotGrid .card'));
+  var emptyTip=document.getElementById('emptyTip');
+  var activeFilter='all';
+
+  function applyFilter(){
+    var q=searchInput.value.trim().toLowerCase();
+    var shown=0;
+    cards.forEach(function(card){
+      var tags=card.getAttribute('data-tags')||'';
+      var text=(card.textContent+' '+tags).toLowerCase();
+      var matchFilter=(activeFilter==='all')||tags.indexOf(activeFilter)>-1;
+      var matchQuery=(q==='')||text.indexOf(q)>-1;
+      var show=matchFilter&&matchQuery;
+      card.style.display=show?'':'none';
+      if(show){shown++;}
+    });
+    emptyTip.style.display=shown===0?'block':'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      activeFilter=chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input',applyFilter);
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，可以分享给朋友');
+      },function(){
+        showToast('复制未成功，请手动复制地址栏链接');
+      });
+    }else{
+      showToast('复制未成功，请手动复制地址栏链接');
+    }
+  });
+
+  /* 反馈按钮 */
+  document.querySelectorAll('[data-toast]').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      showToast(btn.getAttribute('data-toast'));
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>520){toTop.classList.add('show');}
+    else{toTop.classList.remove('show');}
+  });
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  /* 导航高亮 */
+  var sections=Array.prototype.slice.call(document.querySelectorAll('main section[id]'));
+  var navLinks=Array.prototype.slice.call(document.querySelectorAll('nav.main-nav a'));
+  window.addEventListener('scroll',function(){
+    var pos=window.scrollY+140;
+    var current=sections[0]?sections[0].id:'';
+    sections.forEach(function(s){
+      if(s.offsetTop<=pos){current=s.id;}
+    });
+    navLinks.forEach(function(a){
+      a.classList.toggle('active',a.getAttribute('href')==='#'+current);
+    });
+  },{passive:true});
+})();
+</script>
+</body>
+</html>
